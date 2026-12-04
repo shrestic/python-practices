@@ -1,0 +1,638 @@
+{
+ "subject": "python",
+ "roadmap_approved_at": "2026-12-04",
+ "roadmap_slack_link": "https://the-home-labworkspace.slack.com/archives/C0CPC8EU98E/p1796358839435669",
+ "study_start": "2026-12-07",
+ "lessons": [
+  {
+   "code": "01",
+   "name": "python-first-steps",
+   "source": "https://github.com/realpython/materials/tree/master/python-first-steps",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "02",
+   "name": "python-variables",
+   "source": "https://github.com/realpython/materials/tree/master/python-variables",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "03",
+   "name": "python-basic-data-types",
+   "source": "https://github.com/realpython/materials/tree/master/python-basic-data-types",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "04",
+   "name": "python-operators-expressions",
+   "source": "https://github.com/realpython/materials/tree/master/python-operators-expressions",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "05",
+   "name": "python-conditional-statements",
+   "source": "https://github.com/realpython/materials/tree/master/python-conditional-statements",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "06",
+   "name": "python-for-loop",
+   "source": "https://github.com/realpython/materials/tree/master/python-for-loop",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "07",
+   "name": "python-while-loop",
+   "source": "https://github.com/realpython/materials/tree/master/python-while-loop",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "08",
+   "name": "python-function",
+   "source": "https://github.com/realpython/materials/tree/master/python-function",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "09",
+   "name": "python-string",
+   "source": "https://github.com/realpython/materials/tree/master/python-string",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "10",
+   "name": "python-list",
+   "source": "https://github.com/realpython/materials/tree/master/python-list",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "11",
+   "name": "python-tuple",
+   "source": "https://github.com/realpython/materials/tree/master/python-tuple",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "12",
+   "name": "python-dicts",
+   "source": "https://github.com/realpython/materials/tree/master/python-dicts",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "13",
+   "name": "python-set",
+   "source": "https://github.com/realpython/materials/tree/master/python-set",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "14",
+   "name": "python-list-comprehension",
+   "source": "https://github.com/realpython/materials/tree/master/python-list-comprehension",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "15",
+   "name": "python-exceptions",
+   "source": "https://github.com/realpython/materials/tree/master/python-exceptions",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "16",
+   "name": "python-import",
+   "source": "https://github.com/realpython/materials/tree/master/python-import",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "17",
+   "name": "python-modules-packages",
+   "source": "https://github.com/realpython/materials/tree/master/python-modules-packages",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "18",
+   "name": "python-pathlib",
+   "source": "https://github.com/realpython/materials/tree/master/python-pathlib",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "19",
+   "name": "python-json",
+   "source": "https://github.com/realpython/materials/tree/master/python-json",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "20",
+   "name": "python-scope-legb-rule",
+   "source": "https://github.com/realpython/materials/tree/master/python-scope-legb-rule",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "21",
+   "name": "python-mutable-immutable",
+   "source": "https://github.com/realpython/materials/tree/master/python-mutable-immutable",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "22",
+   "name": "python-iterators-iterables",
+   "source": "https://github.com/realpython/materials/tree/master/python-iterators-iterables",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "23",
+   "name": "generators",
+   "source": "https://github.com/realpython/materials/tree/master/generators",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "24",
+   "name": "python-enumerate",
+   "source": "https://github.com/realpython/materials/tree/master/python-enumerate",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "25",
+   "name": "python-f-string",
+   "source": "https://github.com/realpython/materials/tree/master/python-f-string",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "26",
+   "name": "python-with-statement",
+   "source": "https://github.com/realpython/materials/tree/master/python-with-statement",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "27",
+   "name": "python-class",
+   "source": "https://github.com/realpython/materials/tree/master/python-class",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "28",
+   "name": "python-oop",
+   "source": "https://github.com/realpython/materials/tree/master/python-oop",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "29",
+   "name": "python-property",
+   "source": "https://github.com/realpython/materials/tree/master/python-property",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "30",
+   "name": "python-magic-methods",
+   "source": "https://github.com/realpython/materials/tree/master/python-magic-methods",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "31",
+   "name": "inheritance-and-composition",
+   "source": "https://github.com/realpython/materials/tree/master/inheritance-and-composition",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "32",
+   "name": "python-data-classes",
+   "source": "https://github.com/realpython/materials/tree/master/python-data-classes",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "33",
+   "name": "python-enum",
+   "source": "https://github.com/realpython/materials/tree/master/python-enum",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "34",
+   "name": "python-namedtuple",
+   "source": "https://github.com/realpython/materials/tree/master/python-namedtuple",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "35",
+   "name": "python-type-hints-multiple-types",
+   "source": "https://github.com/realpython/materials/tree/master/python-type-hints-multiple-types",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "36",
+   "name": "python-type-checking",
+   "source": "https://github.com/realpython/materials/tree/master/python-type-checking",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "37",
+   "name": "python-closure",
+   "source": "https://github.com/realpython/materials/tree/master/python-closure",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "38",
+   "name": "primer-on-python-decorators",
+   "source": "https://github.com/realpython/materials/tree/master/primer-on-python-decorators",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "39",
+   "name": "python-inner-functions",
+   "source": "https://github.com/realpython/materials/tree/master/python-inner-functions",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "40",
+   "name": "python-logging",
+   "source": "https://github.com/realpython/materials/tree/master/python-logging",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "41",
+   "name": "pytest-python-testing",
+   "source": "https://github.com/realpython/materials/tree/master/pytest-python-testing",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "42",
+   "name": "python-unittest",
+   "source": "https://github.com/realpython/materials/tree/master/python-unittest",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "43",
+   "name": "unittest-mock",
+   "source": "https://github.com/realpython/materials/tree/master/unittest-mock",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "44",
+   "name": "python-debugging-pdb",
+   "source": "https://github.com/realpython/materials/tree/master/python-debugging-pdb",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "45",
+   "name": "python-pydantic",
+   "source": "https://github.com/realpython/materials/tree/master/python-pydantic",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "46",
+   "name": "python-protocol",
+   "source": "https://github.com/realpython/materials/tree/master/python-protocol",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "47",
+   "name": "python-interface",
+   "source": "https://github.com/realpython/materials/tree/master/python-interface",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "48",
+   "name": "python-mixins",
+   "source": "https://github.com/realpython/materials/tree/master/python-mixins",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "49",
+   "name": "python-metaclasses",
+   "source": "https://github.com/realpython/materials/tree/master/python-metaclasses",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "50",
+   "name": "solid-principles-python",
+   "source": "https://github.com/realpython/materials/tree/master/solid-principles-python",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "51",
+   "name": "python-memory-management",
+   "source": "https://github.com/realpython/materials/tree/master/python-memory-management",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "52",
+   "name": "python-gil",
+   "source": "https://github.com/realpython/materials/tree/master/python-gil",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "53",
+   "name": "python-concurrency",
+   "source": "https://github.com/realpython/materials/tree/master/python-concurrency",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "54",
+   "name": "intro-to-threading",
+   "source": "https://github.com/realpython/materials/tree/master/intro-to-threading",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "55",
+   "name": "thread-safety-locks",
+   "source": "https://github.com/realpython/materials/tree/master/thread-safety-locks",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "56",
+   "name": "python-asyncio",
+   "source": "https://github.com/realpython/materials/tree/master/python-asyncio",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "57",
+   "name": "python-async-iterators",
+   "source": "https://github.com/realpython/materials/tree/master/python-async-iterators",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "58",
+   "name": "python-parallel-processing",
+   "source": "https://github.com/realpython/materials/tree/master/python-parallel-processing",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "59",
+   "name": "python-profiling",
+   "source": "https://github.com/realpython/materials/tree/master/python-profiling",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "60",
+   "name": "python-performance-optimization-guide",
+   "source": "https://github.com/realpython/materials/tree/master/python-performance-optimization-guide",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "61",
+   "name": "python-httpx",
+   "source": "https://github.com/realpython/materials/tree/master/python-httpx",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "62",
+   "name": "fastapi-python-web-apis",
+   "source": "https://github.com/realpython/materials/tree/master/fastapi-python-web-apis",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  },
+  {
+   "code": "63",
+   "name": "python-sqlite-sqlalchemy",
+   "source": "https://github.com/realpython/materials/tree/master/python-sqlite-sqlalchemy",
+   "status": "planned",
+   "review_version": 0,
+   "rewrite_count": 0,
+   "date": null,
+   "slack_link": null
+  }
+ ]
+}
