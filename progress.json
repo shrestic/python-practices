@@ -12,7 +12,9 @@
    "review_version": 0,
    "rewrite_count": 0,
    "date": null,
-   "slack_link": null
+   "slack_link": null,
+   "scheduled_date": "2026-12-08",
+   "schedule_slack_link": "https://the-home-labworkspace.slack.com/archives/C0CPC8EU98E/p1796699405828769"
   },
   {
    "code": "02",
